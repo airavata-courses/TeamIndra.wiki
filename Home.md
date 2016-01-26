@@ -20,7 +20,7 @@
      job.cores={Number of cores}
      job.email={Email id for job status notifications}
 
-**After Editing the config properties file , you can execute the application and choose between two sample applications we have created.**
+**After editing the config properties file , you can execute the application and choose between two sample applications we have created.**
 
      1. MPI Hello
      2. Sort App
