@@ -21,8 +21,14 @@
 
 **After editing the config properties file , you can execute the application and choose between two sample applications we have created.**
 
-     1. MPI Hello
+     1. MPI Hello 
      2. Sort App
+
+**Assumptions for this Milestone :**
+
+     Both the applications have been already deployed on the server and can be directly used for execution.
+     Exe. files of both the Applications must be copied to the scratch folder of the user 
+>    "/N/dc2/scratch/{Username}/"
 
 **You can select any application.It will then automatically generate a PBS script as per the configuration , copy it to your scratch and queue the job for running and return a queue id.**
 **For now , we have just implemented polling for job status on console for all the jobs that a user has submitted. Later we can add more abstraction and optimize the job status viewing.**
