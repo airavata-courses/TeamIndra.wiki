@@ -15,7 +15,6 @@
      # job configuration for scheduling the job
      job.name= {Job Name}
      job.nodes={Number of Nodes }
-     job.maxMemory={ Memory in GB}
      job.wallTime={Walltime for the job in HH:MM:SS format}
      job.cores={Number of cores}
      job.email={Email id for job status notifications}
