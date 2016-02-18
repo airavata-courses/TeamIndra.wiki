@@ -7,7 +7,7 @@
      Both the applications have been already deployed on the server and can be directly used for execution.
      Copy folder from following URL https://github.com/airavata-courses/TeamIndra/tree/master/copy%20to%20server%20scratch%20dir to the directory > "/N/dc2/scratch/{Username}/" and provide permission using : chomod 777 filename 
 
-**You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat**
+**You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat.**
 
 
 ###Enter the following details in the config.properties file.
