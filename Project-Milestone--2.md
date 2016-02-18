@@ -24,3 +24,6 @@
 **Upon successful submission of the job , you will get the job ID. Record the job ID to monitor the status of the job.**
 
 ![](https://www.dropbox.com/s/lsaykk5hpgjyqao/Form_2.PNG?raw=1) 
+
+
+**You can use the job ID to monitor the status of the job using the Get Status section . Similarly, you can also cancel a scheduled job using the Cancel job section.**
