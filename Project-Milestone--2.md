@@ -10,7 +10,7 @@
 **You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat. **
 
 
-###Enter the following details in the config.properties file. It can be found in /WEB-INF/classes/config.properties .
+###Enter the following details in the config.properties file. It can be found in _/WEB-INF/classes/config.properties_ .
  
 **Connection parameters**
 
