@@ -1,0 +1,38 @@
+#Project Milestone-4
+#Instructions for code compilation 
+Checkout code from milestone 4 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service
+
+###Enter the following details in the config.properties file. It can be found in _/WEB-INF/classes/config.properties_ .
+ 
+**Connection parameters**
+
+     host.url=karst.uits.iu.edu
+     host.username= {Enter your Username}
+     sshkey.key_path= {Physical path to the sshkey}
+     sshkey.passphrase= {Passphrase for the sshkey}
+
+Run maven build which will create indra.war file in terget directory 
+
+#deploying the WAR
+  
+**You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat. **
+
+###After editing the config properties file , you can run the application on server and use the form hosted on
+[http://localhost:8080/indra/](http://localhost:8080/indra/)
+
+#Sample input files for growmax 
+We have uploaded some sample input files to git. You can find them at https://github.com/airavata-courses/TeamIndra/tree/master/sample%20input%20files
+
+Upload .tpr file first from the UI. On success you can schedule the job using the form provided.
+
+###Enter the details as shown below : 
+
+![](https://www.dropbox.com/s/yb2pe2cw17xkvgy/Form.PNG?raw=1)
+
+###Upon successful submission of the job , you will get the job ID. 
+
+![](https://www.dropbox.com/s/lsaykk5hpgjyqao/Form_2.PNG?raw=1) 
+
+**You can use the job ID to monitor the status of the job using the Get Status section . Similarly, you can also cancel a scheduled job using the Cancel job section.**
+
+The page will al
