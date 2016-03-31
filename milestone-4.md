@@ -2,7 +2,7 @@
 #Instructions for code compilation 
 Checkout code from milestone 4 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service
 
-###Enter the following details in the config.properties file. It can be found in _/WEB-INF/classes/config.properties_ .
+Enter the following details in the config.properties file. It can be found in _/WEB-INF/classes/config.properties_ .
  
 **Connection parameters**
 
