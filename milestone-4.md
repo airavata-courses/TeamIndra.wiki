@@ -18,12 +18,13 @@ Run maven build which will create indra.war file in terget directory
 
 #deploying the WAR
   
-**You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat. **
+Database setup:
+Install mysql server. Use schema present in https://github.com/airavata-courses/TeamIndra/blob/master/Gateway%20Web%20Service/src/main/resources/scripts/db/schema.sql to create initial database.
 
-After editing the config properties file , you can run the application on server and use the form hosted on
-[http://localhost:8080/indra/](http://localhost:8080/indra/)
+Install Apache tomcat server. Copy indra.war file to webapp folder. You can run the application on server and use the form hosted on
+[http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
 
-#Sample input files for growmax 
+#Sample input files for GROWMACS
 We have uploaded some sample input files to git. You can find them at https://github.com/airavata-courses/TeamIndra/tree/master/sample%20input%20files
 
 Upload .tpr file first from the UI. On success you can schedule the job using the form provided.
