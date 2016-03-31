@@ -17,7 +17,7 @@ Run maven build which will create indra.war file in terget directory
   
 **You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat. **
 
-###After editing the config properties file , you can run the application on server and use the form hosted on
+After editing the config properties file , you can run the application on server and use the form hosted on
 [http://localhost:8080/indra/](http://localhost:8080/indra/)
 
 #Sample input files for growmax 
