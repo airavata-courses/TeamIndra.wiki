@@ -11,6 +11,9 @@ Enter the following details in the config.properties file. It can be found in _/
      sshkey.key_path= {Physical path to the sshkey}
      sshkey.passphrase= {Passphrase for the sshkey}
 
+Adding users (Optional)
+You can edit file https://github.com/airavata-courses/TeamIndra/blob/master/Gateway%20Web%20Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
+
 Run maven build which will create indra.war file in terget directory 
 
 #deploying the WAR
@@ -35,4 +38,4 @@ Upload .tpr file first from the UI. On success you can schedule the job using th
 
 **You can use the job ID to monitor the status of the job using the Get Status section . Similarly, you can also cancel a scheduled job using the Cancel job section.**
 
-The page will al
+The page will also display the status of already submitted jobs. 
