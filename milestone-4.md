@@ -2,7 +2,7 @@
 #Instructions for code compilation 
 Checkout code from milestone 4 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service
 
-Enter the following details in the config.properties file. It can be found in https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service/src/main/resources/config.properties
+Enter the following details in the config.properties file. It can be found in Gateway Web Service/src/main/resources/config.properties
  
 **Connection parameters**
 
@@ -12,14 +12,14 @@ Enter the following details in the config.properties file. It can be found in ht
      sshkey.passphrase= {Passphrase for the sshkey}
 
 Adding users (Optional)
-You can edit file https://github.com/airavata-courses/TeamIndra/blob/master/Gateway%20Web%20Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
+You can edit file Gateway Web Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
 
 Run maven build which will create indra.war file in terget directory 
 
 #deploying the WAR
   
 Database setup:
-Install mysql server. Use schema present in https://github.com/airavata-courses/TeamIndra/blob/master/Gateway%20Web%20Service/src/main/resources/scripts/db/schema.sql to create initial database.
+Install mysql server. Use schema present in  Gateway Web Service/src/main/resources/scripts/db/schema.sql to create initial database.
 
 Install Apache tomcat server. Copy indra.war file to webapp folder. You can run the application on server and use the form hosted on
 [http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
