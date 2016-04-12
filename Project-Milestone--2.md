@@ -15,9 +15,10 @@ Enter the following details in the config.properties file. It can be found in Ga
 
 #Building WAR file 
 go to directory Gateway Web Service
-Run following commands:
-mvn clean
-mvn package
+Run following commands:<br />
+mvn clean <br />
+mvn package<br />
+
 
 You will find the generated war file in directory 
  Gateway Web Service/target with name indra-1.0.0-BUILD-SNAPSHOT.war
@@ -33,21 +34,6 @@ Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webap
 
      Both the applications have been already deployed on the server and can be directly used for execution.
      Copy folder from following URL https://github.com/airavata-courses/TeamIndra/tree/master/copy%20to%20server%20scratch%20dir to the directory > "/N/dc2/scratch/{Username}/" and provide permission using : chomod 777 filename 
-
-**You will need Apache Tomcat installed to be able to run this application. You will also need to deploy war file in Tomcat. **
-
-
-###Enter the following details in the config.properties file. It can be found in _/WEB-INF/classes/config.properties_ .
- 
-**Connection parameters**
-
-     host.url=karst.uits.iu.edu
-     host.username= {Enter your Username}
-     sshkey.key_path= {Physical path to the sshkey}
-     sshkey.passphrase= {Passphrase for the sshkey}
-
-###After editing the config properties file , you can run the application on server and use the form hosted on
-[http://localhost:8080/indra/](http://localhost:8080/indra/)
 
 ###Enter the details as shown below : 
 
