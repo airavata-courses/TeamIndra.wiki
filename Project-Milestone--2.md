@@ -1,5 +1,32 @@
 #Project Milestone-2
 
+#Instructions for code compilation 
+Checkout code from milestone 4 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service
+
+Enter the following details in the config.properties file. It can be found in Gateway Web Service/src/main/resources/config.properties
+ 
+**Connection parameters**
+
+     host.url=karst.uits.iu.edu
+     host.username= {Enter your Username}
+     sshkey.key_path= {Physical path to the sshkey}
+     sshkey.passphrase= {Passphrase for the sshkey}
+
+
+#Building WAR file 
+go to directory Gateway Web Service
+Run following commands:
+mvn clean
+mvn package
+
+You will find the generated war file in directory 
+ Gateway Web Service/target with name indra-1.0.0-BUILD-SNAPSHOT.war
+
+#deploying the WAR
+  
+Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. Restart the tomcat. You can run the application on server and use the form hosted on
+[http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
+
 #Instructions for Running Milestone 2 :
 
 **Assumptions for this Milestone :**
