@@ -14,14 +14,21 @@ Enter the following details in the config.properties file. It can be found in Ga
 Adding users (Optional)
 You can edit file Gateway Web Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
 
-Run maven build which will create indra.war file in terget directory 
+#Building WAR file 
+go to directory Gateway Web Service
+Run following commands:
+mvn clean
+mvn package
+
+You will find the generated war file in directory 
+ Gateway Web Service/target with name indra-1.0.0-BUILD-SNAPSHOT.war
 
 #deploying the WAR
   
 Database setup:
 Install mysql server. Use schema present in  Gateway Web Service/src/main/resources/scripts/db/schema.sql to create initial database.
 
-Install Apache tomcat server. Copy indra.war file to webapp folder. You can run the application on server and use the form hosted on
+Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. You can run the application on server and use the form hosted on
 [http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
 
 #Sample input files for GROWMACS
