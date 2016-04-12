@@ -28,7 +28,7 @@ You will find the generated war file in directory
 Database setup:
 Install mysql server. Use schema present in  Gateway Web Service/src/main/resources/scripts/db/schema.sql to create initial database.
 
-Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. You can run the application on server and use the form hosted on
+Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. Restart the tomcat. You can run the application on server and use the form hosted on
 [http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
 
 #Sample input files for GROWMACS
