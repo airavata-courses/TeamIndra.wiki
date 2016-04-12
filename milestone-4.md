@@ -31,7 +31,7 @@ Install mysql server. Use schema present in  Gateway Web Service/src/main/resour
 Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. Restart the tomcat. You can run the application on server and use the form hosted on
 [http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
 
-#Sample input files for GROWMACS
+#Sample input files for GROMACS
 We have uploaded some sample input files to git. You can find them at https://github.com/airavata-courses/TeamIndra/tree/master/sample%20input%20files
 
 Upload .tpr file first from the UI. On success you can schedule the job using the form provided.
