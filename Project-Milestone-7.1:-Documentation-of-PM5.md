@@ -36,5 +36,7 @@ The detailed workflow is described as a part of Milestone 5 : https://github.com
 We used the following files for our installation process :
 
 travis.yml : Configuration file for github 
+
 appspec.yml : Configuration file for applications code deploy service(https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service)
+
 install.sh :  Script used to install the application
