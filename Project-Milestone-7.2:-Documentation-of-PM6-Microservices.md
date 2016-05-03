@@ -23,7 +23,7 @@ Out of these till now we have completed moving first three responsibilities into
 
 ### Architecture Diagram
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="AJmN7d0"><a href="//imgur.com/AJmN7d0">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![](http://postimg.org/image/t6d4d3f0x/)
 
 ### Workflow 
 
