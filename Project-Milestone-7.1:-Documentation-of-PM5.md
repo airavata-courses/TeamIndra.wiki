@@ -25,7 +25,7 @@ Travis will run your tests on every pull request contributors will make.
 
 Also , it has easy integration with Amazon's CodeDeploy service which would be easily be compatible with Amazon VM.
 
-Hence , after appropriate deliberation , we decided to move ahead with Travis because of its simple 
+Hence , after appropriate deliberation , we decided to move ahead with Travis because of its simplicity.
 
 ## Implementation of CI/CD
 The detailed workflow is described as a part of Milestone 5 : https://github.com/airavata-courses/TeamIndra/wiki/Project-Milestone-5:-Continuous-Integration-and-Deployment
