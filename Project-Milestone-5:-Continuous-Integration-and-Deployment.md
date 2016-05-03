@@ -27,3 +27,18 @@ After you have a completed AppSpec file, you bundle it, along with your deployab
 11. Also if you want to deploy your code using special instructions and directory settings , you can write your own shell script and execute it using the appspec file.**
 
 For testing the process , you can push a commit to the GitHub branch and Travis will automatically build and push the application to the Amazon S3 bucket . The code will then be deployed using the appspec file. 
+
+`Project Specific Deployment instructions :   `   
+`1. Modify the .travis.yml file and change : `
+   `a) region and bucketname depending on your configuration.`
+   `b) the application name.`
+
+`2. Configure your Travis CI and add variables $AWS_ACCESS_KEY and $AWS_SECRET_KEY so that it picks up variables from there.`
+
+`3. Connect to your VM instance using ssh client and install Maven, Tomcat and MySQL server .`
+
+`4. Also ensure port 8080 is allowed and opened.`
+
+`5. Modify the install.sh script and the appspec.yml as required.`
+
+`6. Change the root-context.xml file and put the login credentials for the MySQL Server database before deploying.`
