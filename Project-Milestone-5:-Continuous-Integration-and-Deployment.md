@@ -1,49 +1,29 @@
 #Project Milestone-5
 #Instructions for code compilation 
-Checkout code from milestone 5 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service
+1. Checkout code from milestone 5 branch from https://github.com/airavata-courses/TeamIndra/tree/master/Gateway%20Web%20Service  
+Installation instructions are same as the previous : https://github.com/airavata-courses/TeamIndra/wiki/Project-Milestone-4
 
-Enter the following details in the config.properties file. It can be found in Gateway Web Service/src/main/resources/config.properties
- 
-**Connection parameters**
+1. We first configured and linked Travis CI to the repository.
 
-     host.url=karst.uits.iu.edu
-     host.username= {Enter your Username}
-     sshkey.key_path= {Physical path to the sshkey}
-     sshkey.passphrase= {Passphrase for the sshkey}
+2. For Travis CI create a .travis.yml file in the root of your repository with the necessary instructions for project deployment. This file is required for every branch if Travis CI needs to be triggered.
 
-Adding users (Optional)
-You can edit file Gateway Web Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
+3. Also configure the necessary settings on https://travis-ci.org/profile/
 
-#Building WAR file 
-go to directory Gateway Web Service
-Run following commands:
-mvn clean
-mvn package
+ 4. Try testing the configuration by pushing a change to the branch that you want to deploy.
 
-You will find the generated war file in directory 
- Gateway Web Service/target with name indra-1.0.0-BUILD-SNAPSHOT.war
+5. You can find the entire build log on https://travis-ci.org/airavata-courses/TeamIndra/branches
 
-#deploying the WAR
-  
-Database setup:
-Install mysql server. Use schema present in  Gateway Web Service/src/main/resources/scripts/db/schema.sql to create initial database.
+6. Create a new profile in Amazon in IAM for Travis and assign the necessary permissions using Policies Tab.Also create roles for CodeDeploy using the AWSCodeDeploy Role.
 
-Install Apache tomcat server. Copy  indra-1.0.0-BUILD-SNAPSHOT.war file to webapp folder. Restart the tomcat. You can run the application on server and use the form hosted on
-[http://localhost:8080/indra/](http://localhost:8080/indra/) to schedule job. 
+7. Create an Amazon S3 bucket where the application to be deployed can be pushed as a zip.
 
-#Sample input files for GROMACS
-We have uploaded some sample input files to git. You can find them at https://github.com/airavata-courses/TeamIndra/tree/master/sample%20input%20files
+8. Create a CodeDeployApplication using the above create CodeDeployRole. Create and Amazon EC2 instance and launch it.
 
-Upload .tpr file first from the UI. On success you can schedule the job using the form provided.
+9. Connect to the VM instance using ssh and install and start the CodeDeploy service. Also install the necessary software and services required for deploying the application. ( eg : Apache Tomcat , MySQL server ).
 
-###Enter the details as shown below : 
+10. Now create an appspec.yml file in your repository. An AppSpec file must be named appspec.yml. It must be placed in the root of an application's source code's directory structure. AppSpec files that do not follow this requirement will cause associated deployments to fail.  
+After you have a completed AppSpec file, you bundle it, along with your deployable content, into an archive file (zip, tar, or compressed tar). For more information regarding the appspec file refer : http://docs.aws.amazon.com/codedeploy/latest/userguide/app-spec-ref.html
 
-![](https://www.dropbox.com/s/yb2pe2cw17xkvgy/Form.PNG?raw=1)
+11. Also if you want to deploy your code using special instructions and directory settings , you can write your own shell script and execute it using the appspec file.**
 
-###Upon successful submission of the job , you will get the job ID. 
-
-![](https://www.dropbox.com/s/lsaykk5hpgjyqao/Form_2.PNG?raw=1) 
-
-**You can use the job ID to monitor the status of the job using the Get Status section . Similarly, you can also cancel a scheduled job using the Cancel job section.**
-
-The page will also display the status of already submitted jobs. 
+For testing the process , you can push a commit to the GitHub branch and Travis will automatically build and push the application to the Amazon S3 bucket . The code will then be deployed using the appspec file. 
