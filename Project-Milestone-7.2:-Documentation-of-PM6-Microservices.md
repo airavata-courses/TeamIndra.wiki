@@ -23,7 +23,7 @@ Out of these till now we have completed moving first three responsibilities into
 
 ### Architecture Diagram
 
-![](http://postimg.org/image/t6d4d3f0x/)
+![](http://s32.postimg.org/eael5i3md/microservices.png)
 
 ### Workflow 
 
