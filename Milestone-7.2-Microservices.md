@@ -21,6 +21,10 @@ Out of these till now we have completed moving first three responsibilities into
 
 * **Database Microservice**: This is a separate microservice intercepting calls from the other microservices, and completes the JDBC/ JPA requests by interacting with the sql server on Amazon RDS. 
 
+### Architecture Diagram
+
+![](http://imgur.com/AJmN7d0)
+
 ### Workflow 
 
 Workflow for a single job submission is as follows:
