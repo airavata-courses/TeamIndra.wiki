@@ -6,10 +6,12 @@ Enter the following details in the config.properties file. It can be found in Ga
  
 **Connection parameters**
 
-     host.url=karst.uits.iu.edu
+    
      host.username= {Enter your Username}
      sshkey.key_path= {Physical path to the sshkey}
+     bigred.sshkey.key_path = {big red ssh key path}
      sshkey.passphrase= {Passphrase for the sshkey}
+     bigred.sshkey.passphrase={Passphrase for big red}
 
 Adding users (Optional)
 You can edit file Gateway Web Service/src/main/webapp/WEB-INF/spring/spring-security.xml to add more users. Use the username and password specified here to login to UI.
@@ -47,3 +49,7 @@ Upload .tpr file first from the UI. On success you can schedule the job using th
 **You can use the job ID to monitor the status of the job using the Get Status section . Similarly, you can also cancel a scheduled job using the Cancel job section.**
 
 The page will also display the status of already submitted jobs. 
+
+
+#Selecting host to run the job
+From UI you can select the host on which to run the job. It can be BigRed or Karst.
