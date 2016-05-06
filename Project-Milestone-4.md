@@ -53,3 +53,16 @@ The page will also display the status of already submitted jobs.
 
 #Selecting host to run the job
 From UI you can select the host on which to run the job. It can be BigRed or Karst.
+
+#Database schema information
+Database schema is named as scigw which has single tables called job_details. It holds following information
+UUID = UUID for job
+JOBID = job id on bigred or karst
+WALLTIME = expected execution time
+EMAIL = email to send results
+job_status = job status
+submit_time = submit time of job
+username = web username 
+jobname = job name
+local_path = local path of downloaded files
+hostname= bigred2 or karst
